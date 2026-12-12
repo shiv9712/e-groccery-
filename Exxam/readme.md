@@ -1,7 +1,7 @@
 # 🛒 E-Grocery Super Market
 
-Github Link-: 
-Live Link-: 
+Github Link-: https://github.com/shiv9712/e-groccery-/tree/main/Exxam
+Live Link-: https://chic-centaur-654902.netlify.app/
 
 A clean and modern **E-Grocery Super Market Website** built using HTML and CSS. This project displays grocery products in an organized product grid with product images, categories, ratings, discounts, prices, and Add buttons.
 
